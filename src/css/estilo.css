@@ -39,7 +39,8 @@ section{padding:clamp(4rem,7.5vw,7.5rem) var(--margen)}
 
 header{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:var(--eje) minmax(0,1fr);height:var(--alto);background:#fff;font-family:var(--titulos);view-transition-name:cabecera}
 header a{text-decoration:none}
-.marca{display:flex;align-items:center;padding-left:var(--margen);background:var(--marino);color:#fff;font-size:1.05rem;font-weight:700}
+.marca{display:flex;align-items:center;padding-left:var(--margen);background:var(--marino);color:#fff}
+.marca svg{height:2.6rem;width:auto}
 .marca:focus-visible{outline-offset:-6px}
 .menu{display:flex;box-shadow:0 1px var(--linea);align-items:center;justify-content:flex-end;gap:clamp(1.3rem,2.5vw,2.5rem);padding-right:var(--margen);font-size:.875rem}
 .menu a{padding:.6rem 0}
@@ -151,6 +152,7 @@ th{font-weight:500;width:8rem;padding-right:1rem;color:var(--marino)}
 footer{background:var(--marino);color:#a9b7ca;display:grid;grid-template-columns:var(--eje) minmax(0,1fr);padding:2.2rem 0;font-size:.85rem}
 footer p{margin:0}
 footer p:first-child{padding:0 2rem 0 var(--margen)}
+footer svg{display:block;height:2.6rem;width:auto;margin-bottom:1.3rem;color:#fff}
 footer a{color:#fff}
 footer a+a{margin-left:1.2rem}
 
@@ -188,6 +190,7 @@ mark{background:#ffe680;color:#222;padding:0 .2em}
   :root{--eje:var(--margen)}
   header{grid-template-columns:auto minmax(0,1fr)}
   .marca{padding-right:var(--margen)}
+  .marca svg{height:2rem}
   .inicio{height:auto;min-height:0;grid-template-columns:minmax(0,1fr)}
   .diapos{order:-1;height:54vh;height:54svh}
   .lema{padding:2rem var(--margen) 2.6rem}
