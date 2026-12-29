@@ -1,0 +1,14 @@
+---
+layout: base.njk
+clase: interior
+seccion: articulos
+titulo: Artículos
+permalink: /articulos/
+descripcion: Comentarios de sentencias y notas sobre derecho civil, mercantil y concursal.
+---
+{% from "foto.njk" import foto %}<div class="cabeza">{{ foto("centro", "", "100vw", true, true) }}<h1>Artículos</h1></div>
+<section class="ultimos">
+<div class="articulos">
+{% for a in collections.articulos %}{% set nivel = "h2" %}{% include "entrada.njk" %}{% endfor %}
+</div>
+</section>

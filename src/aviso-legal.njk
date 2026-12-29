@@ -1,0 +1,28 @@
+---
+layout: documento.njk
+titulo: Aviso legal
+traduccion: /en/legal-notice/
+permalink: /aviso-legal/
+descripcion: Datos del titular de esta web y condiciones de uso.
+---
+<h2>Titular</h2>
+<div>
+<p>En cumplimiento del artículo 10 de la Ley 34/2002, estos son los datos del titular de esta web:</p>
+<table>
+<tr><th scope="row">Nombre</th><td>{{ despacho.abogado }}. Ejerce con el nombre {{ despacho.marca }}.</td></tr>
+<tr><th scope="row">NIF</th><td>{% if despacho.nif %}{{ despacho.nif }}{% else %}{% falta "Obligatorio" %}{% endif %}</td></tr>
+<tr><th scope="row">Domicilio</th><td>{% if despacho.direccion %}{{ despacho.direccion }} {{ despacho.ciudad }}{% else %}{% falta "Obligatorio" %}{% endif %}</td></tr>
+<tr><th scope="row">Correo</th><td>{{ despacho.correo }}</td></tr>
+<tr><th scope="row">Teléfono</th><td>{% if despacho.telefono %}{{ despacho.telefono }}{% else %}{% falta "Obligatorio: la ley pide otra vía directa además del correo" %}{% endif %}</td></tr>
+<tr><th scope="row">Profesión</th><td>Abogado. {{ textos.es.colegiado }}</td></tr>
+<tr><th scope="row">Títulos</th><td>{% if despacho.titulo %}{{ despacho.titulo }}, expedidos en {{ despacho.paisTitulo }}{% else %}{% falta "Título académico y país de expedición. Obligatorio" %}{% endif %}</td></tr>
+</table>
+<p>La profesión se rige por el Estatuto General de la Abogacía Española (Real Decreto 135/2021, de 2 de marzo) y por el Código Deontológico de la Abogacía Española, que pueden consultarse en <a href="https://www.abogacia.es">abogacia.es</a>.</p>
+</div>
+<h2>Contenido de la web</h2>
+<div>
+<p>Los artículos y la información de estas páginas son de carácter general y responden a la ley y a la jurisprudencia de la fecha en que se escribieron. No son asesoramiento sobre un caso concreto ni crean una relación entre abogado y cliente.</p>
+<p>Los textos son de {{ despacho.abogado }}. Pueden citarse con mención del autor y enlace al original.</p>
+</div>
+<h2>Actualización</h2>
+<div><p>{{ despacho.actualizado }}</p></div>

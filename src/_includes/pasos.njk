@@ -1,0 +1,9 @@
+<section class="trabajo">
+  <h2>{{ T.pasosTitulo }}</h2>
+  <ol>{% for p in T.pasos %}
+    <li>
+      <h3>{{ p[0] }}</h3>
+      <p>{{ p[1] | safe }}</p>
+    </li>{% endfor %}
+  </ol>
+</section>

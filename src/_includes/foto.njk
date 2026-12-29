@@ -1,0 +1,1 @@
+{% macro foto(n, alt, sizes, grande, prisa) %}<img src="/img/{{ n }}.webp"{% if grande %} srcset="/img/{{ n }}-m.webp 1000w, /img/{{ n }}.webp 2000w" sizes="{{ sizes or '100vw' }}" width="2000" height="1334"{% else %} width="1300" height="867"{% endif %} alt="{{ alt }}"{% if prisa %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>{% endmacro %}

@@ -1,0 +1,26 @@
+---
+layout: base.njk
+clase: portada
+---
+{% from "foto.njk" import foto %}{% set T = paginas[idioma] %}{% set t = textos[idioma] %}{% set S = servicios[idioma] %}
+<section class="inicio">
+  <div class="lema">
+    <h1>{{ T.inicio.titulo | safe }}</h1>
+    <p>{{ T.inicio.sub }}</p>
+  </div>
+  <div class="diapos">{% for f in T.fotos %}
+    <figure{% if loop.first %} class="visible"{% endif %}>{{ foto(f, "", "(max-width:960px) 100vw, 66vw", true, loop.first) }}</figure>{% endfor %}
+  </div>
+</section>
+
+<section class="entradilla">
+  <h2>{{ T.entrada }}</h2>
+  <p>{{ T.intro | safe }}</p>
+</section>
+
+<section class="servicios">
+  <h2>{{ T.servicios }}</h2>
+  <ul class="franjas">{% for s in S %}
+    <li{% if loop.first %} class="abierta"{% endif %}><a href="{{ t.nav[1][0] }}#{{ s.id }}">{{ foto(s.foto, "") }}<span class="nombre">{{ s.titulo }}</span><span class="breve">{{ s.resumen }}</span></a></li>{% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,43 @@
+{% set t = textos[idioma] %}<!doctype html>
+<html lang="{{ idioma }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if titulo %}{{ titulo }} | {{ despacho.marca }}{% else %}{{ despacho.marca }} | {{ t.abogadoEn }} {{ despacho.ciudad }}{% endif %}</title>
+<meta name="description" content="{{ descripcion }}">
+<link rel="canonical" href="{{ despacho.web }}{{ page.url }}">
+{% if traduccion %}<link rel="alternate" hreflang="{{ idioma }}" href="{{ despacho.web }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ t.otroIdioma }}" href="{{ despacho.web }}{{ traduccion }}">{% endif %}
+{% if borrador %}<meta name="robots" content="noindex">{% endif %}
+<meta property="og:title" content="{{ titulo or despacho.marca }}">
+<meta property="og:description" content="{{ descripcion }}">
+<meta property="og:locale" content="{{ t.locale }}">
+<meta property="og:image" content="{{ despacho.web }}/img/compartir.jpg">
+<meta name="theme-color" content="#0f1e35">
+<link rel="icon" href="/css/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/adventor.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body class="{{ clase }}">
+<a class="saltar" href="#contenido">{{ t.saltar }}</a>
+<header>
+  <a class="marca" href="{{ t.inicio }}">{{ despacho.marca }}</a>
+  <nav class="menu" aria-label="{{ t.secciones }}">
+    {% for e in t.nav %}<a href="{{ e[0] }}"{% if page.url == e[0] %} aria-current="page"{% endif %}>{{ e[1] }}</a>
+    {% endfor %}{% if idioma == "es" and collections.articulos.length %}<a href="/articulos/"{% if seccion == "articulos" %} aria-current="true"{% endif %}>Artículos</a>{% endif %}
+    <a href="{{ t.contacto[0] }}"{% if page.url == t.contacto[0] %} aria-current="page"{% endif %}>{{ t.contacto[1] }}</a>
+    <a class="idioma" href="{{ traduccion or t.otroInicio }}" lang="{{ t.otroIdioma }}" hreflang="{{ t.otroIdioma }}">{{ t.otroNombre }}</a>
+  </nav>
+</header>
+<main id="contenido">
+{{ content | safe }}
+</main>
+<footer>
+  <p>{{ despacho.abogado }}<br>{{ t.colegiado }}</p>
+  <p><a href="{{ t.legal[0] }}">{{ t.legal[1] }}</a> <a href="{{ t.privacidad[0] }}">{{ t.privacidad[1] }}</a></p>
+</footer>
+{% if borrador %}<p class="aviso" lang="es">Versión de trabajo. Lo <mark>marcado así</mark> falta y lo <span class="confirmar">subrayado</span> tienes que confirmarlo.</p>{% endif %}
+<script src="/js/web.js"></script>
+</body>
+</html>

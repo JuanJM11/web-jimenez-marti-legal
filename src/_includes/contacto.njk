@@ -1,0 +1,21 @@
+---
+layout: base.njk
+clase: interior
+---
+{% from "foto.njk" import foto %}{% set c = paginas[idioma].contacto %}
+<div class="cabeza">{{ foto("cupula", "", "(max-width:960px) 100vw, 66vw", true, true) }}<h1>{{ c.titulo }}</h1></div>
+<section class="contacto">
+  <h2>{{ c.datos }}</h2>
+  <div>
+    <p class="correo"><a href="mailto:{{ despacho.correo }}">{{ despacho.correo }}</a></p>
+    <dl>
+      {% if despacho.telefono or borrador %}<dt>{{ c.telefono }}</dt>
+      <dd>{% if despacho.telefono %}<a href="tel:{{ despacho.telefono | replace(" ", "") }}">{{ despacho.telefono }}</a>{% else %}{% falta "Teléfono" %}{% endif %}</dd>{% endif %}
+      <dt>{{ c.direccion }}</dt>
+      <dd>{% if despacho.direccion %}{{ despacho.direccion }} {% else %}{% falta "Calle, número y código postal" %} {% endif %}{{ despacho.ciudad }}{% if idioma == "en" %}, Spain{% endif %}</dd>
+    </dl>
+  </div>
+  {% for t in c.texto %}<h2>{{ t[0] }}</h2>
+  <div><p>{{ t[1] | safe }}</p></div>
+  {% endfor %}
+</section>

@@ -1,0 +1,31 @@
+{
+  "marca": "Jiménez Martí Legal",
+  "abogado": "Juan Jiménez Martí",
+  "ciudad": "Valencia",
+  "correo": "juan@jimenezmartilegal.com",
+  "web": "https://jimenezmartilegal.com",
+  "telefono": "",
+  "direccion": "",
+  "nif": "",
+  "titulo": "Doble grado en Derecho y ADE por la Universidad de Valencia y Máster de Acceso a la Abogacía",
+  "paisTitulo": "España",
+  "alojamiento": "",
+  "proveedorCorreo": "",
+  "transferencias": "",
+  "foto": "",
+  "actualizado": "28 de diciembre de 2026",
+  "tituloEn": "Double degree in Law and Business Administration (University of Valencia) and master’s degree required for admission as an <i lang=\"es\">abogado</i>",
+  "formacion": [
+    "Doble grado en Derecho y ADE por la Universidad de Valencia",
+    "Máster de Acceso a la Abogacía y título propio en Derecho Internacional de los Negocios por la Universidad CEU Cardenal Herrera"
+  ],
+  "formacionEn": [
+    "Double degree in Law and Business Administration, University of Valencia",
+    "Master’s degree required for admission as an <i lang=\"es\">abogado</i> and university-specific degree (<i lang=\"es\">título propio</i>) in International Business Law, CEU Cardenal Herrera University"
+  ],
+  "transferenciasEn": "",
+  "actualizadoEn": "28 December 2026",
+  "textosConfirmados": false,
+  "idiomas": "Español e inglés (nivel avanzado)",
+  "idiomasEn": "Spanish and English (advanced level)"
+}

@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Jiménez Martí Legal | Abogado en Valencia</title>
+<meta name="description" content="Abogado en Valencia para pymes y particulares: contratos, disputas contractuales, derecho societario, arrendamientos, inmuebles y concurso.">
+<link rel="canonical" href="https://jimenezmartilegal.com/">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Jiménez Martí Legal">
+<meta property="og:description" content="Abogado en Valencia para pymes y particulares: contratos, disputas contractuales, derecho societario, arrendamientos, inmuebles y concurso.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://jimenezmartilegal.com/">
+<meta property="og:image" content="https://jimenezmartilegal.com/img/compartir.jpg">
+<meta name="theme-color" content="#0f1e35">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>@font-face{font-family:Schibsted;src:url(fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Adventor;src:url(fonts/adventor.woff2) format("woff2");font-display:swap;ascent-override:97%;descent-override:26%;line-gap-override:0%}
+@font-face{font-family:Adventor;src:url(fonts/adventor-negrita.woff2) format("woff2");font-weight:700;font-display:swap;ascent-override:97%;descent-override:26%;line-gap-override:0%}
+
+
+/* Todas las páginas comparten un eje vertical: a su izquierda va el marino y a su derecha, la foto o el texto */
+:root{
+  color-scheme:light;
+  --marino:#0f1e35;
+  --texto:#2b384c;
+  --gris:#5b687b;
+  --claro:#eff2f6;
+  --linea:#d3d9e1;
+  --margen:max(4.5vw,20px);
+  --eje:max(34vw,20rem);
+  --hueco:clamp(2rem,4vw,4.5rem);
+  --alto:4.5rem;
+  --titulos:Adventor,"Century Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--alto);-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--texto);font:400 .9375rem/1.7 Schibsted,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+h1,h2,h3{font-family:var(--titulos);color:var(--marino);font-weight:400;line-height:1.2;margin:0;text-align:justify}
+h1{font-size:clamp(1.8rem,2.65vw,3.1rem);line-height:1.14;letter-spacing:-.015em}
+h2{font-size:clamp(1.5rem,2vw,2.1rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+main p{text-align:justify;hyphens:auto;hyphenate-limit-chars:7 3 3}
+main a{hyphens:manual}
+:is(.lema,.retrato) p,dd p,.nota,.fecha,.hueco{text-align:start;hyphens:manual}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--marino);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+section{padding:clamp(4rem,7.5vw,7.5rem) var(--margen)}
+.enlace{font-family:var(--titulos);font-weight:700;font-size:.9rem;text-underline-offset:.45em}
+
+header{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:var(--eje) minmax(0,1fr);height:var(--alto);background:#fff;font-family:var(--titulos);view-transition-name:cabecera}
+header a{text-decoration:none}
+.marca{display:flex;align-items:center;padding-left:var(--margen);background:var(--marino);color:#fff;font-size:1.05rem;font-weight:700}
+.marca:focus-visible{outline-offset:-6px}
+.menu{display:flex;box-shadow:0 1px var(--linea);align-items:center;justify-content:flex-end;gap:clamp(1.3rem,2.5vw,2.5rem);padding-right:var(--margen);font-size:.875rem}
+.menu a{padding:.6rem 0}
+.menu a:is(:hover,[aria-current]){text-decoration:underline;text-underline-offset:.55em}
+.menu .idioma{color:var(--gris)}
+
+.inicio{display:grid;grid-template-columns:var(--eje) minmax(0,1fr);height:calc(100vh - var(--alto));height:calc(100svh - var(--alto));min-height:30rem;padding:0;background:var(--marino)}
+.lema{align-self:end;padding:2rem 1.5rem clamp(3rem,9vh,6rem) var(--margen);color:#c3cede}
+/* Las dos líneas del titular acaban a la misma altura; --letras es lo que ocupa la más larga, en anchos de letra */
+.lema h1{color:#fff;width:fit-content;font-size:min(2.6rem,(var(--eje) - var(--margen) - 1.6rem)/var(--letras));line-height:1.25;--letras:11.6}
+.lema h1 span{display:block;white-space:nowrap;text-align-last:justify}
+:lang(en) .lema h1{--letras:14}
+.lema p{text-wrap:balance;margin-top:1.3rem;max-width:22rem}
+.diapos{position:relative;overflow:hidden}
+.diapos figure{position:absolute;inset:0;margin:0;visibility:hidden}
+.diapos img{width:100%;height:100%;object-fit:cover}
+.diapos .previa{visibility:visible}
+.diapos .visible{visibility:visible;z-index:1}
+
+.entradilla,.trabajo,.contacto,.ficha,.detalle,.filas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,calc(100vw - var(--eje) - var(--margen)));column-gap:0}
+.entradilla{row-gap:1.8rem}
+.entradilla>*{grid-column:2}
+.entradilla p{max-width:44rem}
+/* La medida está elegida para que la frase, justificada, no deje huecos: --letras es el ancho de la línea en tamaños de letra */
+.entradilla h2,.entrada{--letras:28.8;--caja:calc(100vw - var(--eje) - var(--margen));font:400 min(2.1rem,var(--caja)/var(--letras))/1.34 var(--titulos);width:calc(var(--letras)*1em);color:var(--marino);hyphens:manual!important}
+.ficha .entrada{margin-bottom:1.6rem;max-width:none!important}
+
+.servicios{padding:0}
+.servicios h2{padding:0 var(--margen) 1.8rem var(--eje)}
+.franjas{list-style:none;margin:0;padding:0;display:flex;height:clamp(24rem,62vh,34rem);background:var(--marino)}
+.franjas li{flex:1 1 0;min-width:0;transition:flex-grow .6s cubic-bezier(.3,.7,.2,1)}
+.franjas .abierta{flex-grow:3}
+.franjas a{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:1.4rem clamp(.8rem,1.2vw,1.4rem);overflow:hidden;color:#fff;text-decoration:none;box-shadow:inset 1px 0 #ffffff2e}
+.franjas a:focus-visible{outline-offset:-6px}
+.franjas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.franjas a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0f1e3500 30%,#0f1e35eb 82%),#0f1e35a6;transition:background-color .6s}
+.franjas .abierta a::after{background-color:#0f1e3500}
+.nombre{font:400 clamp(.86rem,1.05vw,1.15rem)/1.3 var(--titulos);min-height:3.9em;display:flex;align-items:end;padding-bottom:.45rem}
+.breve{display:block;width:clamp(15rem,22vw,24rem);height:3.4em;font-size:.875rem;line-height:1.55;opacity:0;transition:opacity .2s}
+.abierta .breve{opacity:1;transition:opacity .4s .25s}
+
+.trabajo h2{grid-column:2;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.trabajo ol{grid-column:2;list-style:none;counter-reset:paso;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem var(--hueco)}
+.trabajo li{counter-increment:paso;border-top:1px solid var(--marino);padding-top:1.1rem}
+.trabajo li:nth-child(even){translate:0 3.5rem}
+.trabajo ol{padding-bottom:3.5rem}
+.trabajo h3{display:flex;gap:.7em;margin-bottom:.8rem}
+.trabajo h3::before{content:counter(paso);color:#5d7aa3}
+
+
+.articulos article{display:grid;grid-template-columns:calc(var(--eje) - var(--margen)) minmax(0,1fr);align-items:start;padding:1.8rem 0;border-top:1px solid var(--linea)}
+.articulos article:last-child{border-bottom:1px solid var(--linea)}
+.articulos .imagen{display:block;overflow:hidden;aspect-ratio:3/2;margin-right:2.5rem}
+.articulos img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.articulos article:hover img{transform:scale(1.04)}
+.articulos div p{max-width:40rem}
+.rotulo{margin:.3rem 0 .8rem;font-size:clamp(1.25rem,1.7vw,1.7rem);line-height:1.28;max-width:26em}
+.rotulo a{text-decoration:none}
+.articulos article:hover .rotulo a{text-decoration:underline;text-decoration-thickness:1px}
+time,.fecha{color:var(--gris);font-size:.875rem}
+
+.cabeza{display:grid;grid-template-columns:var(--eje) minmax(0,1fr);background:var(--marino)}
+.cabeza img{order:2;width:100%;height:clamp(17rem,48vh,27rem);object-fit:cover}
+.cabeza h1{align-self:end;color:#fff;padding:2rem 1.5rem 2.2rem var(--margen)}
+.baja h1{font-size:clamp(1.25rem,1.6vw,1.8rem);line-height:1.32;hyphens:auto;hyphenate-limit-chars:9 4 4}
+
+.retrato{position:sticky;top:calc(var(--alto) + 1.5rem);align-self:start;padding-right:2.5rem}
+.retrato h2{font-size:1.25rem;margin-bottom:.3rem}
+.retrato p{margin-bottom:.15rem;overflow-wrap:anywhere}
+.retrato :is(img,.hueco){width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:1.3rem}
+.hueco{background:var(--claro);padding:1.2rem}
+.ficha>div:last-child>p{max-width:44rem}
+dl{display:grid;grid-template-columns:9rem minmax(0,1fr);margin:3rem 0 0}
+dt,dd{margin:0;padding:1rem 0;border-top:1px solid var(--linea)}
+dt{font-family:var(--titulos);font-weight:700;font-size:.9rem;color:var(--marino)}
+dd p{margin-bottom:.35rem}
+
+.detalle{padding:clamp(3.5rem,6vw,6rem) var(--margen)}
+.lado{position:sticky;top:calc(var(--alto) + 1.5rem);align-self:start;padding-right:2.5rem}
+.panel{position:relative;overflow:hidden;aspect-ratio:3/2;margin-top:2rem}
+.panel div{position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.panel .visible{opacity:1}
+.panel img{width:100%;height:100%;object-fit:cover}
+.indice{font:400 .9rem/1.4 var(--titulos)}
+.indice a{display:block;text-decoration:none;color:var(--gris);padding:.42rem 0;transition:color .2s,padding .3s}
+.indice a:is(:hover,.actual){color:var(--marino)}
+.indice .actual{padding-left:1rem;box-shadow:inset 2px 0 var(--marino)}
+.detalle section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.5rem var(--hueco);padding:1.5rem 0 clamp(2.5rem,4.5vw,4rem);border-top:1px solid var(--linea)}
+.detalle section:last-of-type{padding-bottom:0}
+.detalle h2{font-size:1.05rem;line-height:1.35;grid-row:1/9}
+.detalle section p{grid-column:2;margin:0}
+.nota{margin-top:2rem}
+
+
+.documento .titulo{padding:clamp(3rem,6vw,5rem) var(--margen) clamp(1.5rem,3vw,2.5rem)}
+.documento .vista>.filas{padding:0 var(--margen) 5rem}
+.filas{row-gap:2.2rem}
+.filas>div{max-width:42rem}
+.filas h2{font-size:1.1rem;line-height:1.35;padding-right:2rem}
+.texto{padding:clamp(3rem,6vw,5rem) var(--margen) clamp(4rem,7vw,6rem) var(--eje);font-size:1rem}
+.texto>*{max-width:42rem}
+.texto h2{font-size:1.35rem;margin:2.4rem 0 .8rem}
+.texto .enlace{display:inline-block;margin-top:1.2rem}
+table{border-collapse:collapse;width:100%;margin:1.4rem 0}
+th,td{text-align:left;vertical-align:top;padding:.6rem 0;border-top:1px solid var(--linea)}
+td{overflow-wrap:anywhere}
+th{font-weight:500;width:8rem;padding-right:1rem;color:var(--marino)}
+
+footer{background:var(--marino);color:#a9b7ca;display:grid;grid-template-columns:var(--eje) minmax(0,1fr);padding:2.2rem 0;font-size:.85rem}
+footer p{margin:0}
+footer p:first-child{padding:0 2rem 0 var(--margen)}
+footer a{color:#fff}
+footer a+a{margin-left:1.2rem}
+
+mark{background:#ffe680;color:#222;padding:0 .2em}
+.confirmar{text-decoration:underline 2px #d9a900;text-underline-offset:.25em}
+.aviso{position:sticky;bottom:0;margin:0;padding:.4rem var(--margen);background:#fff;border-top:1px solid var(--linea);font-size:.8125rem;z-index:4}
+.saltar{position:absolute;left:-999px}
+.saltar:focus{left:var(--margen);top:0;z-index:9;background:#fff;padding:.7em}
+
+.trabajo{background:var(--claro)}
+.contacto>*{border-top:1px solid var(--linea);padding:1.5rem 0 clamp(2.2rem,4vw,3.5rem)}
+.contacto>:is(h2:first-child,h2:first-child+div){border:0;padding-top:0}
+.contacto h2{font-size:1.05rem;line-height:1.35;padding-right:1rem}
+.contacto p{max-width:44rem}
+.contacto .correo{font:400 clamp(1.15rem,2.1vw,2.1rem)/1.3 var(--titulos);text-align:start;overflow-wrap:anywhere}
+.contacto dl{margin-top:1.8rem}
+.contacto dd:last-child,.contacto dt:last-of-type{padding-bottom:0}
+
+/* Las fotos entran desde el borde derecho hacia el eje */
+@media(prefers-reduced-motion:no-preference){
+  @keyframes cortina{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+  @keyframes asentar{from{transform:scale(1.14)}to{transform:none}}
+  .diapos .entra{animation:cortina 1.3s cubic-bezier(.7,0,.2,1)}
+  .diapos .entra img{animation:asentar 2.4s cubic-bezier(.2,.6,.2,1)}
+  .cabeza img{animation:cortina 1s cubic-bezier(.7,0,.2,1)}
+}
+@media(min-width:961px){.franjas li:nth-child(3) img{object-position:80% 50%}}
+@media(min-width:961px) and (max-width:1200px){.franjas a{padding-inline:.5rem}.nombre{font-size:.78rem}.breve{width:19rem}}
+@media(max-width:1100px){
+  .detalle section{grid-template-columns:minmax(0,1fr)}
+  .detalle section p{grid-column:1;margin-bottom:.4rem}
+  .detalle h2{grid-row:auto}
+}
+@media(max-width:960px){
+  :root{--eje:var(--margen)}
+  header{grid-template-columns:auto minmax(0,1fr)}
+  .marca{padding-right:var(--margen)}
+  .inicio{height:auto;min-height:0;grid-template-columns:minmax(0,1fr)}
+  .diapos{order:-1;height:54vh;height:54svh}
+  .lema{padding:2rem var(--margen) 2.6rem}
+  .entradilla,.trabajo,.contacto,.ficha,.detalle,.filas,.cabeza,footer{grid-template-columns:minmax(0,1fr)}
+  :is(.entradilla,.trabajo)>:is(h2,p,ol){grid-column:1}
+  .contacto>div{border:0;padding-top:0}
+  .contacto h2{padding-bottom:.8rem}
+  .lema h1{font-size:min(2.2rem,(100vw - 2*var(--margen))/var(--letras))}
+  .franjas{flex-direction:column;height:auto}
+  .franjas a{padding:1.3rem var(--margen);min-height:8.5rem;box-shadow:inset 0 1px #ffffff2e}
+  .franjas a::after{background:linear-gradient(80deg,#0f1e35eb 35%,#0f1e3566)!important}
+  .nombre{font-size:1.1rem;min-height:0;padding-bottom:.35rem}
+  .breve{width:auto;max-width:26rem;height:auto;opacity:1}
+  .articulos article{grid-template-columns:minmax(0,1fr);gap:1.2rem}
+  .articulos .imagen{margin:0}
+  .cabeza img{order:0;height:36vh}
+  .cabeza h1{padding:1.6rem var(--margen)}
+  .retrato,.lado{position:static;padding:0}
+  .retrato :is(img,.hueco){max-width:17rem}
+  .ficha{row-gap:2.5rem}
+  .lado .panel{display:none}
+  .indice{margin-bottom:2.5rem}
+  .filas{gap:.4rem}
+  .filas>div+*{margin-top:1.5rem}
+  .texto{padding-inline:var(--margen)}
+  footer{gap:.8rem}
+  footer p{padding:0 var(--margen)}
+}
+@media(max-width:740px){
+  :root{--alto:5.6rem}
+  header{grid-template-columns:minmax(0,1fr);grid-template-rows:2.9rem 2.7rem}
+  .menu{position:static;justify-content:flex-end;padding:0 var(--margen);gap:clamp(.85rem,4.6vw,1.8rem)}
+  .menu .idioma{position:absolute;top:0;right:var(--margen);color:#fff;line-height:2.9rem;padding:0}
+}
+@media(max-width:640px){
+  .entradilla h2,.entrada{--letras:21;font-size:max(1rem,var(--caja)/var(--letras));width:min(100%,calc(var(--letras)*1em))}
+  .trabajo ol{grid-template-columns:minmax(0,1fr)}
+  .trabajo ol{gap:2rem;padding:0}
+  .trabajo li:nth-child(even){translate:none}
+  dl{grid-template-columns:minmax(0,1fr)}
+  dt{padding-bottom:0}
+  dd{border:0;padding-top:.2rem}
+  th{width:7rem;padding-right:.5rem}
+}
+@media(max-height:740px){.lado .panel{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::after,::before{transition:none!important}@view-transition{navigation:none}}
+@media print{header{position:static}.aviso{display:none}}
+
+[hidden]{display:none!important}</style></head><body class="portada">
+<header data-l="es">
+  <a class="marca" href="#inicio">Jiménez Martí Legal</a>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#la-firma">La firma</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+    <a class="idioma" href="#en" lang="en" hreflang="en">English</a>
+  </nav>
+</header><header data-l="en" hidden>
+  <a class="marca" href="#en">Jiménez Martí Legal</a>
+  <nav class="menu" aria-label="Sections">
+    <a href="#the-firm">The firm</a>
+    <a href="#services">Services</a>
+    
+    <a href="#contact">Contact</a>
+    <a class="idioma" href="#inicio" lang="es" hreflang="es">Español</a>
+  </nav>
+</header><main><div id="v-inicio" class="vista" data-c="portada" lang="es">
+
+<section class="inicio">
+  <div class="lema">
+    <h1><span>Abogado de pymes y</span> <span>particulares en Valencia</span></h1>
+    <p>Litigación civil y mercantil, contratación y derecho concursal.</p>
+  </div>
+  <div class="diapos">
+    <figure class="visible"><img src="img/ciencias.webp" srcset="img/ciencias-m.webp 1000w, img/ciencias.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" fetchpriority="high"></figure>
+    <figure><img src="img/virgen.webp" srcset="img/virgen-m.webp 1000w, img/virgen.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" loading="lazy"></figure>
+    <figure><img src="img/torre.webp" srcset="img/torre-m.webp 1000w, img/torre.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="entradilla">
+  <h2>Asesoramiento y defensa en asuntos civiles y mercantiles, desde la negociación del contrato hasta los tribunales.</h2>
+  <p>Asesoro a empresas, autónomos y particulares en la redacción, negociación y revisión de sus contratos. Si surge un conflicto, me ocupo de la reclamación extrajudicial y de la defensa ante los tribunales.</p>
+</section>
+
+<section class="servicios">
+  <h2>Servicios</h2>
+  <ul class="franjas">
+    <li class="abierta"><a href="#contratos"><img src="img/sombra.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Contratación civil y mercantil</span><span class="breve">Redacción, negociación y revisión de contratos para empresas y particulares.</span></a></li>
+    <li><a href="#disputas"><img src="img/puerta.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Disputas contractuales</span><span class="breve">Reclamaciones por impago o incumplimiento, para demandantes y demandados.</span></a></li>
+    <li><a href="#societario"><img src="img/ayuntamiento.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Derecho societario</span><span class="breve">Constitución de sociedades, pactos de socios y conflictos societarios.</span></a></li>
+    <li><a href="#arrendamientos"><img src="img/balcones.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Arrendamientos y desahucios</span><span class="breve">Contratos, reclamación de rentas y desahucios.</span></a></li>
+    <li><a href="#compraventas"><img src="img/tejados.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Compraventas de inmuebles</span><span class="breve">Arras, incumplimientos, cargas no comunicadas y vicios ocultos.</span></a></li>
+    <li><a href="#construccion"><img src="img/arcos.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Deficiencias constructivas</span><span class="breve">Reclamaciones frente a promotoras, constructoras y técnicos.</span></a></li>
+    <li><a href="#concursal"><img src="img/torres.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Concurso y segunda oportunidad</span><span class="breve">Segunda oportunidad, concurso de pymes y representación de acreedores.</span></a></li>
+  </ul>
+</section>
+
+</div>
+<div id="v-la-firma" class="vista" data-c="interior" lang="es" hidden>
+
+<div class="cabeza"><img src="img/horizonte.webp" srcset="img/horizonte-m.webp 1000w, img/horizonte.webp 2000w" sizes="100vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>La firma</h1></div>
+<section class="ficha">
+  <div class="retrato">
+    <h2>Juan Jiménez Martí</h2>
+    <p>Abogado</p>
+  </div>
+  <div>
+    <p class="entrada">Asesoramiento y defensa en asuntos civiles y mercantiles, desde la negociación del contrato hasta los tribunales.</p>
+    <p>Mi trayectoria se ha centrado principalmente en la litigación civil y mercantil: disputas contractuales y societarias, reclamaciones por deficiencias constructivas y procedimientos sobre compraventas y arrendamientos de inmuebles.</p>
+    <p>También he asesorado a empresas y particulares en la negociación de sus contratos, y a deudores en situación de insolvencia, tanto en el concurso de acreedores como en la segunda oportunidad.</p>
+    <p>Puedo intervenir en casi todas las fases de una operación civil o mercantil: reviso la propuesta inicial, redacto y negocio el contrato y, si surge un conflicto, asumo la defensa en el procedimiento.</p>
+    
+    <dl>
+      <dt>Formación</dt>
+      <dd><p>Doble grado en Derecho y ADE por la Universidad de Valencia</p><p>Máster de Acceso a la Abogacía y título propio en Derecho Internacional de los Negocios por la Universidad CEU Cardenal Herrera</p></dd>
+      <dt>Colegiación</dt>
+      <dd>N.º 19.841, Ilustre Colegio de Abogados de Valencia (ICAV)</dd>
+      <dt>Idiomas</dt>
+      <dd>Español e inglés (nivel avanzado)</dd>
+    </dl>
+  </div>
+</section>
+
+</div>
+<div id="v-contacto" class="vista" data-c="interior" lang="es" hidden>
+
+<div class="cabeza"><img src="img/cupula.webp" srcset="img/cupula-m.webp 1000w, img/cupula.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>Contacto</h1></div>
+<section class="contacto">
+  <h2>Datos de contacto</h2>
+  <div>
+    <p>Datos de contacto disponibles próximamente.</p>
+    <dl>
+      <dt>Despacho</dt>
+      <dd>Valencia</dd>
+    </dl>
+  </div>
+  <h2>Primer correo</h2>
+  <div><p>Basta con exponer brevemente los hechos, identificar a la otra parte e indicar si hay algún plazo en curso. Con esos datos compruebo que no existe conflicto de intereses. Hasta que te lo confirme, no envíes documentación confidencial.</p></div>
+  <h2>Si has recibido una demanda</h2>
+  <div><p>Indica la fecha en que se te notificó. El plazo para contestar es de veinte días hábiles en el juicio ordinario y de diez en el verbal.</p></div>
+  
+</section>
+
+</div>
+<div id="v-contact" class="vista" data-c="interior" lang="en" hidden>
+
+<div class="cabeza"><img src="img/cupula.webp" srcset="img/cupula-m.webp 1000w, img/cupula.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>Contact</h1></div>
+<section class="contacto">
+  <h2>Contact details</h2>
+  <div>
+    <p>Contact details coming soon.</p>
+    <dl>
+      <dt>Office</dt>
+      <dd>Valencia, Spain</dd>
+    </dl>
+  </div>
+  <h2>Your first email</h2>
+  <div><p>A brief account of the facts, the name of the other party and any deadline already running are enough. I use this information to check that there is no conflict of interest. Please do not send confidential documents until I have confirmed this.</p></div>
+  <h2>If you have been served with a claim</h2>
+  <div><p>Please state the date of service. The time limit for filing a defence is twenty working days in ordinary proceedings and ten in simplified proceedings (<i lang="es">juicio verbal</i>).</p></div>
+  
+</section>
+
+</div>
+<div id="v-servicios" class="vista" data-c="interior" lang="es" hidden>
+
+<div class="cabeza"><img src="img/agora.webp" srcset="img/agora-m.webp 1000w, img/agora.webp 2000w" sizes="100vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>Servicios</h1></div>
+<div class="detalle">
+  <div class="lado">
+    <nav class="indice" aria-label="Servicios">
+      <a href="#contratos">Contratación civil y mercantil</a>
+      <a href="#disputas">Disputas contractuales</a>
+      <a href="#societario">Derecho societario</a>
+      <a href="#arrendamientos">Arrendamientos y desahucios</a>
+      <a href="#compraventas">Compraventas de inmuebles</a>
+      <a href="#construccion">Deficiencias constructivas</a>
+      <a href="#concursal">Concurso y segunda oportunidad</a>
+    </nav>
+    <div class="panel" aria-hidden="true">
+      <div class="visible"><img src="img/sombra.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/puerta.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/ayuntamiento.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/balcones.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/tejados.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/arcos.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/torres.webp" width="1300" height="867" alt="" loading="lazy"></div>
+    </div>
+  </div>
+  <div>
+    <section id="contratos">
+      <h2>Contratación civil y mercantil</h2>
+      <p>Redacto, negocio y reviso contratos de servicios, suministro, distribución, obra y préstamo. Si tu empresa firma habitualmente el modelo de la otra parte, puedo redactar uno propio para ella.</p>
+      <p>También reviso contratos de particulares antes de la firma.</p>
+      
+    </section>
+    <section id="disputas">
+      <h2>Disputas contractuales</h2>
+      <p>Represento a empresas y particulares en reclamaciones por impago o incumplimiento, tanto si las presentan como si las reciben. Las deudas documentadas pueden reclamarse mediante un procedimiento monitorio.</p>
+      <p>Si el contrato sigue en vigor, antes de enviar un requerimiento hay que decidir si interesa exigir su cumplimiento o resolverlo y reclamar los daños.</p>
+      
+    </section>
+    <section id="societario">
+      <h2>Derecho societario</h2>
+      <p>Constituyo sociedades y redacto estatutos y pactos de socios.</p>
+      <p>En los conflictos societarios represento a socios o a la sociedad en la impugnación de acuerdos de la junta, la separación de socios y la responsabilidad de administradores.</p>
+      
+    </section>
+    <section id="arrendamientos">
+      <h2>Arrendamientos y desahucios</h2>
+      <p>Preparo contratos de arrendamiento de vivienda, local y nave, reclamo rentas impagadas y tramito desahucios, incluidos los de ocupantes sin título.</p>
+      <p>En la mayoría de los desahucios es necesario intentar antes un acuerdo y poder acreditarlo. Si el requerimiento se limita a exigir el pago, el tribunal puede inadmitir la demanda.</p>
+      
+    </section>
+    <section id="compraventas">
+      <h2>Compraventas de inmuebles</h2>
+      <p>Llevo procedimientos sobre arras, compraventas que no llegan a formalizarse ante notario, cargas no comunicadas y vicios ocultos. Estos últimos deben reclamarse en los seis meses siguientes a la entrega.</p>
+      <p>También reviso el contrato de arras antes de la firma.</p>
+      
+    </section>
+    <section id="construccion">
+      <h2>Deficiencias constructivas</h2>
+      <p>Represento a compradores, comunidades de propietarios y empresas frente a la promotora, la constructora o los técnicos de la obra, por humedades, grietas o instalaciones defectuosas.</p>
+      <p>La ley establece garantías de uno, tres o diez años desde la recepción de la obra, según el defecto, y un plazo de dos años para reclamar desde que aparece el daño. Conviene encargar cuanto antes el informe pericial. Si la obra quedó inacabada, la reclamación se basa en el contrato.</p>
+      
+    </section>
+    <section id="concursal">
+      <h2>Concurso y segunda oportunidad</h2>
+      <p>Tramito la segunda oportunidad de particulares y autónomos que no pueden atender sus deudas. Asesoro a pymes desde los primeros retrasos en los pagos y, si procede, preparo la solicitud de concurso. El administrador debe presentarla en los dos meses siguientes a la fecha en que conoció o debió conocer la insolvencia.</p>
+      <p>También represento a acreedores en el concurso de su deudor.</p>
+      
+    </section>
+  </div>
+</div>
+<section class="trabajo">
+  <h2>Cómo trabajo</h2>
+  <ol>
+    <li>
+      <h3>Escucho tu caso</h3>
+      <p>Me expones tu situación, ya se trate de un pleito o de un contrato pendiente de firma. Una vez comprobado que no existe conflicto de intereses, reviso la documentación del asunto, incluida la que pueda resultar desfavorable. En la consulta examinamos las cuestiones principales, las opciones disponibles y las pruebas con las que cuentas.</p>
+    </li>
+    <li>
+      <h3>Definimos la estrategia</h3>
+      <p>Analizo en profundidad las cuestiones jurídicas y te expongo qué puede conseguirse con cada opción y qué riesgos conlleva. La estrategia se decide de común acuerdo, en función de tus intereses.</p>
+    </li>
+    <li>
+      <h3>La llevamos a cabo</h3>
+      <p>Me ocupo de las actuaciones acordadas, desde la primera hasta la última. En la mayoría de los pleitos civiles y mercantiles es obligatorio intentar un acuerdo antes de demandar, y también llevo esa negociación.</p>
+    </li>
+    <li>
+      <h3>Te mantengo informado</h3>
+      <p>Te informo de cada novedad, de los plazos y de las decisiones pendientes, y nos reunimos siempre que sea necesario. Si surge otra cuestión jurídica, aunque sea ajena al asunto, también puedo atenderla.</p>
+    </li>
+  </ol>
+</section>
+
+
+</div>
+<div id="v-aviso-legal" class="vista" data-c="documento" lang="es" hidden>
+<div class="titulo"><h1>Aviso legal</h1></div>
+<div class="filas">
+<h2>Titular</h2>
+<div>
+<p>En cumplimiento del artículo 10 de la Ley 34/2002, estos son los datos del titular de esta web:</p>
+<table>
+<tr><th scope="row">Nombre</th><td>Juan Jiménez Martí. Ejerce con el nombre Jiménez Martí Legal.</td></tr>
+<tr><th scope="row">Profesión</th><td>Abogado. Colegiado 19.841 del Ilustre Colegio de Abogados de Valencia (ICAV)</td></tr>
+<tr><th scope="row">Títulos</th><td>Doble grado en Derecho y ADE por la Universidad de Valencia y Máster de Acceso a la Abogacía, expedidos en España</td></tr>
+</table>
+<p>La profesión se rige por el Estatuto General de la Abogacía Española (Real Decreto 135/2021, de 2 de marzo) y por el Código Deontológico de la Abogacía Española, que pueden consultarse en <a href="https://www.abogacia.es">abogacia.es</a>.</p>
+</div>
+<h2>Contenido de la web</h2>
+<div>
+<p>Los artículos y la información de estas páginas son de carácter general y responden a la ley y a la jurisprudencia de la fecha en que se escribieron. No son asesoramiento sobre un caso concreto ni crean una relación entre abogado y cliente.</p>
+<p>Los textos son de Juan Jiménez Martí. Pueden citarse con mención del autor y enlace al original.</p>
+</div>
+<h2>Actualización</h2>
+<div><p>28 de diciembre de 2026</p></div>
+
+</div>
+
+</div>
+<div id="v-privacidad" class="vista" data-c="documento" lang="es" hidden>
+<div class="titulo"><h1>Privacidad</h1></div>
+<div class="filas">
+<h2>Quién responde</h2>
+<div><p>Juan Jiménez Martí, con los datos que figuran en el <a href="#aviso-legal">aviso legal</a>.</p></div>
+<h2>Qué datos y para qué</h2>
+<div>
+<p>Esta web no tiene formularios, no usa cookies y no mide las visitas.</p>
+<p>Si me escribes o me llamas, trato los datos que me des para contestarte, comprobar si existe un conflicto de intereses y, si lo pides, prepararte un presupuesto. La base es la aplicación de medidas previas a un contrato, a petición tuya (artículo 6.1.b del Reglamento General de Protección de Datos). Los datos de la otra parte los trato por interés legítimo, para comprobar que puedo aceptar el asunto (artículo 6.1.f). No estás obligado a facilitarme datos, aunque sin ellos no podré contestarte. Si me encargas el asunto, el tratamiento se explica en la hoja de encargo.</p>
+</div>
+<h2>Cuánto tiempo</h2>
+<div><p>Si no llega a haber encargo, borro los mensajes al cabo de un año. Si lo hay, conservo el expediente mientras puedan exigirse responsabilidades y durante los plazos que fijen las leyes.</p></div>
+<h2>Quién más los ve</h2>
+<div><p>No cedo tus datos salvo obligación legal. La web está alojada en GitHub Pages, un servicio de GitHub (GitHub, Inc. y GitHub B.V.), que registra la dirección IP de quien la visita por motivos de seguridad (interés legítimo, artículo 6.1.f). GitHub puede tratar ese dato en Estados Unidos: está adherida al Marco de Privacidad de Datos UE-EE. UU. y utiliza las cláusulas contractuales tipo de la Comisión Europea.</p></div>
+<h2>Tus derechos</h2>
+<div><p>Puedes pedir el acceso a tus datos, su rectificación, su supresión, su portabilidad o la limitación del tratamiento, y también oponerse a él. Si crees que no se te ha atendido bien, puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p></div>
+
+</div>
+
+</div>
+<div id="v-en" class="vista" data-c="portada" lang="en" hidden>
+
+<section class="inicio">
+  <div class="lema">
+    <h1><span>Lawyer in Valencia, Spain,</span> <span>for businesses and individuals</span></h1>
+    <p>Civil and commercial litigation, contracts and insolvency.</p>
+  </div>
+  <div class="diapos">
+    <figure class="visible"><img src="img/ciencias.webp" srcset="img/ciencias-m.webp 1000w, img/ciencias.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" fetchpriority="high"></figure>
+    <figure><img src="img/virgen.webp" srcset="img/virgen-m.webp 1000w, img/virgen.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" loading="lazy"></figure>
+    <figure><img src="img/torre.webp" srcset="img/torre-m.webp 1000w, img/torre.webp 2000w" sizes="(max-width:960px) 100vw, 66vw" width="2000" height="1334" alt="" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="entradilla">
+  <h2>Advice and representation in civil and commercial matters, from the negotiation of the contract to court proceedings.</h2>
+  <p>I advise companies, sole traders and individuals on drafting, negotiating and reviewing their contracts. If a dispute arises, I handle the claim out of court and represent them before the Spanish courts.</p>
+</section>
+
+<section class="servicios">
+  <h2>Services</h2>
+  <ul class="franjas">
+    <li class="abierta"><a href="#contracts"><img src="img/sombra.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Civil and commercial contracts</span><span class="breve">Drafting, negotiation and review of contracts for businesses and individuals.</span></a></li>
+    <li><a href="#disputes"><img src="img/puerta.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Contract disputes</span><span class="breve">Claims for non-payment or breach, for claimants and defendants.</span></a></li>
+    <li><a href="#company-law"><img src="img/ayuntamiento.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Company law</span><span class="breve">Company formation, shareholders’ agreements and corporate disputes.</span></a></li>
+    <li><a href="#leases"><img src="img/balcones.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Leases and evictions</span><span class="breve">Lease contracts, rent claims and evictions.</span></a></li>
+    <li><a href="#property-sales"><img src="img/tejados.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Property sales</span><span class="breve">Deposits, breach, undisclosed charges and hidden defects.</span></a></li>
+    <li><a href="#construction"><img src="img/arcos.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Construction defects</span><span class="breve">Claims against developers, builders and building professionals.</span></a></li>
+    <li><a href="#insolvency"><img src="img/torres.webp" width="1300" height="867" alt="" loading="lazy"><span class="nombre">Insolvency and debt relief</span><span class="breve">Debt relief, insolvency of smaller companies and creditors’ claims.</span></a></li>
+  </ul>
+</section>
+
+</div>
+<div id="v-the-firm" class="vista" data-c="interior" lang="en" hidden>
+
+<div class="cabeza"><img src="img/horizonte.webp" srcset="img/horizonte-m.webp 1000w, img/horizonte.webp 2000w" sizes="100vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>The firm</h1></div>
+<section class="ficha">
+  <div class="retrato">
+    <h2>Juan Jiménez Martí</h2>
+    <p>Lawyer</p>
+  </div>
+  <div>
+    <p class="entrada">Advice and representation in civil and commercial matters, from the negotiation of the contract to court proceedings.</p>
+    <p>I am a lawyer qualified in Spain (<i lang="es">abogado</i>). My practice has focused mainly on civil and commercial litigation: contract and shareholder disputes, construction defect claims, and proceedings concerning property sales and leases.</p>
+    <p>I have also advised businesses and individuals on the negotiation of their contracts, and debtors facing insolvency, both in insolvency proceedings and under Spain’s debt relief scheme for individuals.</p>
+    <p>I can act at almost every stage of a civil or commercial transaction: I review the initial proposal, draft and negotiate the contract and, if a dispute arises, represent you in the proceedings.</p>
+    
+    <dl>
+      <dt>Education</dt>
+      <dd><p>Double degree in Law and Business Administration, University of Valencia</p><p>Master’s degree required for admission as an <i lang="es">abogado</i> and university-specific degree (<i lang="es">título propio</i>) in International Business Law, CEU Cardenal Herrera University</p></dd>
+      <dt>Bar membership</dt>
+      <dd>No. 19841, Valencia Bar Association (ICAV)</dd>
+      <dt>Languages</dt>
+      <dd>Spanish and English (advanced level)</dd>
+    </dl>
+  </div>
+</section>
+
+</div>
+<div id="v-services" class="vista" data-c="interior" lang="en" hidden>
+
+<div class="cabeza"><img src="img/agora.webp" srcset="img/agora-m.webp 1000w, img/agora.webp 2000w" sizes="100vw" width="2000" height="1334" alt="" fetchpriority="high"><h1>Services</h1></div>
+<div class="detalle">
+  <div class="lado">
+    <nav class="indice" aria-label="Services">
+      <a href="#contracts">Civil and commercial contracts</a>
+      <a href="#disputes">Contract disputes</a>
+      <a href="#company-law">Company law</a>
+      <a href="#leases">Leases and evictions</a>
+      <a href="#property-sales">Property sales</a>
+      <a href="#construction">Construction defects</a>
+      <a href="#insolvency">Insolvency and debt relief</a>
+    </nav>
+    <div class="panel" aria-hidden="true">
+      <div class="visible"><img src="img/sombra.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/puerta.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/ayuntamiento.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/balcones.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/tejados.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/arcos.webp" width="1300" height="867" alt="" loading="lazy"></div>
+      <div><img src="img/torres.webp" width="1300" height="867" alt="" loading="lazy"></div>
+    </div>
+  </div>
+  <div>
+    <section id="contracts">
+      <h2>Civil and commercial contracts</h2>
+      <p>I draft, negotiate and review contracts for services, supply, distribution, building work and loans. If your company usually signs the other party’s template, I can draft one of its own.</p>
+      <p>I also review contracts for individuals before they sign.</p>
+      
+    </section>
+    <section id="disputes">
+      <h2>Contract disputes</h2>
+      <p>I represent businesses and individuals in claims for non-payment or breach of contract, whether they are bringing the claim or defending it. Documented debts can be claimed through the Spanish order for payment procedure (<i lang="es">monitorio</i>).</p>
+      <p>If the contract is still in force, it is necessary to decide before sending formal notice whether to require performance or to terminate and claim damages.</p>
+      
+    </section>
+    <section id="company-law">
+      <h2>Company law</h2>
+      <p>I set up companies and draft articles of association and shareholders’ agreements.</p>
+      <p>In corporate disputes, I represent shareholders or the company in challenges to resolutions of the general meeting, shareholders’ exit rights and directors’ liability.</p>
+      
+    </section>
+    <section id="leases">
+      <h2>Leases and evictions</h2>
+      <p>I prepare leases for homes, business premises and industrial units, claim unpaid rent and conduct eviction proceedings, including those against occupiers with no legal title.</p>
+      <p>In most evictions, the claimant must first attempt to reach an agreement and be able to prove it. If the letter only demands payment, the court may refuse to admit the claim.</p>
+      
+    </section>
+    <section id="property-sales">
+      <h2>Property sales</h2>
+      <p>I conduct proceedings concerning deposits (<i lang="es">arras</i>), sales that are never completed before a notary, undisclosed charges on the property and hidden defects. The latter must be claimed within six months of delivery.</p>
+      <p>I also review deposit contracts before they are signed.</p>
+      
+    </section>
+    <section id="construction">
+      <h2>Construction defects</h2>
+      <p>I represent buyers, owners’ associations and companies against the developer, the builder or the architects and other professionals involved, over damp, cracks or faulty installations.</p>
+      <p>Spanish law provides for liability periods of one, three or ten years from acceptance of the building work, depending on the defect, and a two-year time limit to claim from the date the damage appears. It is advisable to commission the expert report as soon as possible. If the work was left unfinished, the claim is based on the contract.</p>
+      
+    </section>
+    <section id="insolvency">
+      <h2>Insolvency and debt relief</h2>
+      <p>I handle applications under the debt relief scheme (<i lang="es">segunda oportunidad</i>) for individuals and sole traders who cannot meet their debts. I advise small and medium-sized companies from the first late payments and, where appropriate, prepare the insolvency filing. Directors must file within two months of the date on which they knew, or should have known, of the insolvency.</p>
+      <p>I also represent creditors in their debtor’s insolvency proceedings.</p>
+      
+    </section>
+    
+  </div>
+</div>
+<section class="trabajo">
+  <h2>How I work</h2>
+  <ol>
+    <li>
+      <h3>I listen to your case</h3>
+      <p>You explain your situation, whether it is a court case or a contract you are about to sign. Once I have confirmed that there is no conflict of interest, I review the documents, including any that may be unfavourable. In the consultation we examine the main issues, the options available and the evidence you have.</p>
+    </li>
+    <li>
+      <h3>We define the strategy</h3>
+      <p>I analyse the legal issues in depth and explain what each option could achieve and the risks it carries. We decide on the strategy together, according to your interests.</p>
+    </li>
+    <li>
+      <h3>We carry it out</h3>
+      <p>I carry out the steps we have agreed, from the first to the last. In most civil and commercial cases in Spain, the parties must attempt to reach an agreement before going to court, and I also conduct that negotiation.</p>
+    </li>
+    <li>
+      <h3>I keep you informed</h3>
+      <p>I report to you on every development, on deadlines and on pending decisions, and we meet whenever necessary. If another legal question arises, even an unrelated one, I can also assist with it.</p>
+    </li>
+  </ol>
+</section>
+
+
+</div>
+<div id="v-legal-notice" class="vista" data-c="documento" lang="en" hidden>
+<div class="titulo"><h1>Legal notice</h1></div>
+<div class="filas">
+<h2>Owner</h2>
+<div>
+<p>As required by article 10 of Spanish Law 34/2002, these are the details of the owner of this website:</p>
+<table>
+<tr><th scope="row">Name</th><td>Juan Jiménez Martí, practising as Jiménez Martí Legal</td></tr>
+<tr><th scope="row">Profession</th><td>Lawyer (<i lang="es">abogado</i>). Member no. 19841 of the Valencia Bar Association (ICAV)</td></tr>
+<tr><th scope="row">Qualification</th><td>Double degree in Law and Business Administration (University of Valencia) and master’s degree required for admission as an <i lang="es">abogado</i>, both awarded in Spain</td></tr>
+</table>
+<p>The profession is governed by the General Statute of the Spanish Legal Profession (Royal Decree 135/2021 of 2 March) and by the Code of Conduct of the Spanish Legal Profession, both available at <a href="https://www.abogacia.es">abogacia.es</a>.</p>
+</div>
+<h2>Website content</h2>
+<div>
+<p>The articles and information on these pages are general in nature and reflect the law and case law at the date they were written. They are not advice on a specific case and do not create a lawyer-client relationship.</p>
+<p>The texts were written by Juan Jiménez Martí. They may be quoted with attribution and a link to the original.</p>
+<p>The English pages are a translation. If they differ from the <a href="#inicio">Spanish version</a>, the Spanish version prevails.</p>
+</div>
+<h2>Last updated</h2>
+<div><p>28 December 2026</p></div>
+
+</div>
+
+</div>
+<div id="v-privacy" class="vista" data-c="documento" lang="en" hidden>
+<div class="titulo"><h1>Privacy</h1></div>
+<div class="filas">
+<h2>Who is responsible</h2>
+<div><p>Juan Jiménez Martí, whose details are in the <a href="#legal-notice">legal notice</a>.</p></div>
+<h2>What data, and why</h2>
+<div>
+<p>This website has no forms, uses no cookies and does not track visits.</p>
+<p>If you write to me or call me, I use the data you give me to reply, to check for conflicts of interest and, if you ask for one, to prepare a quote. The legal basis is taking steps at your request before entering into a contract (article 6(1)(b) of the General Data Protection Regulation). I process the other party’s data on the basis of legitimate interests, to check that I can take the case (article 6(1)(f)). You are not obliged to give me any data, although without it I cannot reply. If you instruct me, the engagement letter explains how your data is processed.</p>
+</div>
+<h2>How long</h2>
+<div><p>If you do not instruct me, I delete the messages after one year. If you do, I keep the file for as long as liability may arise and for the periods set by law.</p></div>
+<h2>Who else sees it</h2>
+<div><p>I do not share your data unless the law requires it. The website is hosted on GitHub Pages, a service of GitHub (GitHub, Inc. and GitHub B.V.), which logs visitors’ IP addresses for security reasons (legitimate interests, article 6(1)(f)). GitHub may process that data in the United States: it participates in the EU-U.S. Data Privacy Framework and uses the European Commission’s standard contractual clauses.</p></div>
+<h2>Your rights</h2>
+<div><p>You can ask for access to your data, its rectification, erasure or portability, or the restriction of its processing, and you can also object to it. If you feel your request has not been handled properly, you can complain to the <a href="https://www.aepd.es">Spanish Data Protection Agency</a>.</p></div>
+
+</div>
+
+</div>
+</main><footer data-l="es">
+  <p>Juan Jiménez Martí<br>Colegiado 19.841 del Ilustre Colegio de Abogados de Valencia (ICAV)</p>
+  <p><a href="#aviso-legal">Aviso legal</a> <a href="#privacidad">Privacidad</a></p>
+</footer><footer data-l="en" hidden>
+  <p>Juan Jiménez Martí<br>Member no. 19841 of the Valencia Bar Association (ICAV)</p>
+  <p><a href="#legal-notice">Legal notice</a> <a href="#privacy">Privacy</a></p>
+</footer><script>// Fotos de la portada: pasan solas, salvo si el visitante ha pedido menos movimiento en su equipo
+if (!matchMedia("(prefers-reduced-motion:reduce)").matches) document.querySelectorAll(".diapos").forEach((d) => {
+  const fotos = d.querySelectorAll("figure");
+  let actual = 0;
+  setInterval(() => {
+    const previa = actual;
+    actual = (actual + 1) % fotos.length;
+    fotos.forEach((f, i) => { f.className = i === actual ? "visible entra" : i === previa ? "previa" : ""; });
+  }, 7000);
+});
+
+// Al pasar por un servicio se abre su franja
+document.querySelectorAll(".franjas").forEach((u) => {
+  const franjas = u.querySelectorAll("li");
+  franjas.forEach((li) => ["pointerenter", "focusin"].forEach((e) =>
+    li.addEventListener(e, () => franjas.forEach((x) => x.classList.toggle("abierta", x === li)))));
+});
+
+// En la página de servicios, el índice y la foto siguen a la lectura
+document.querySelectorAll(".detalle").forEach((d) => {
+  const enlaces = d.querySelectorAll(".indice a"), fotos = d.querySelectorAll(".panel>div");
+  const vigia = new IntersectionObserver((v) => v.forEach((e) => {
+    if (e.isIntersecting) enlaces.forEach((a, i) => {
+      const es = a.hash === "#" + e.target.id;
+      a.classList.toggle("actual", es);
+      fotos[i].classList.toggle("visible", es);
+    });
+  }), { rootMargin: "-30% 0px -60%" });
+  d.querySelectorAll("section").forEach((x) => vigia.observe(x));
+});
+
+{
+  const vistas=[...document.querySelectorAll('.vista')];let v=vistas[0];
+  const pintar=()=>{
+    const n=location.hash.slice(1),e=n&&document.getElementById(n);
+    v=document.getElementById('v-'+n)||(e&&e.closest('.vista'))||vistas[0];
+    document.documentElement.lang=v.lang;
+    document.querySelectorAll('[data-l]').forEach(x=>x.hidden=x.dataset.l!==v.lang);
+    vistas.forEach(x=>x.hidden=x!==v);document.body.className=v.dataset.c;
+    document.querySelectorAll('header nav a').forEach(a=>a.hash==='#'+v.id.slice(2)&&!a.classList.contains('idioma')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+    const par={inicio:'en','la-firma':'the-firm',contacto:'contact',servicios:'services','aviso-legal':'legal-notice',privacidad:'privacy'},k=v.id.slice(2);
+    document.querySelectorAll('.idioma').forEach(a=>a.hash='#'+(par[k]||Object.keys(par).find(x=>par[x]===k)||'en'));
+    e&&!e.classList.contains('vista')&&!document.getElementById('v-'+n)?e.scrollIntoView({behavior:'instant'}):scrollTo({top:0,behavior:'instant'});
+  };
+  const ver=()=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches?document.startViewTransition(pintar):pintar();
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();
+    const d=document.getElementById(a.hash.slice(1));
+    if(d&&d.closest('.vista')===v)return d.scrollIntoView();
+    if(location.hash===a.hash)ver();else location.hash=a.hash;
+  });
+  addEventListener('hashchange',ver);if(location.hash)pintar();
+}</script></body></html>

@@ -1,0 +1,6 @@
+<article>
+<a class="imagen" href="{{ a.url }}" tabindex="-1" aria-hidden="true"><img src="/img/{{ a.data.foto or 'cimborrio' }}.webp" alt="" width="2000" height="1334" loading="lazy"></a>
+<div><p><time datetime="{{ a.date | iso }}">{{ a.date | fecha }}</time></p>
+<{{ nivel or "h3" }} class="rotulo"><a href="{{ a.url }}">{{ a.data.titulo }}</a></{{ nivel or "h3" }}>
+<p>{{ a.data.descripcion }}{% if a.data.sinPublicar %} {% falta "Borrador sin publicar" %}{% endif %}</p></div>
+</article>

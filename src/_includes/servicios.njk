@@ -1,0 +1,25 @@
+---
+layout: base.njk
+clase: interior
+---
+{% from "foto.njk" import foto %}{% set T = paginas[idioma] %}{% set S = servicios[idioma] %}
+<div class="cabeza">{{ foto("agora", "", "100vw", true, true) }}<h1>{{ T.servicios }}</h1></div>
+<div class="detalle">
+  <div class="lado">
+    <nav class="indice" aria-label="{{ T.servicios }}">{% for s in S %}
+      <a href="#{{ s.id }}">{{ s.titulo }}</a>{% endfor %}
+    </nav>
+    <div class="panel" aria-hidden="true">{% for s in S %}
+      <div{% if loop.first %} class="visible"{% endif %}>{{ foto(s.foto, "") }}</div>{% endfor %}
+    </div>
+  </div>
+  <div>{% for s in S %}
+    <section id="{{ s.id }}">
+      <h2>{{ s.titulo }}</h2>
+      {% for p in s.texto %}<p>{{ p | safe }}</p>
+      {% endfor %}
+    </section>{% endfor %}
+    {% if borrador and idioma == "es" %}<p class="nota">{% falta "Revisa que llevas todos estos asuntos, incluidos los concursales, y quita lo que no proceda." %}</p>{% endif %}
+  </div>
+</div>
+{% include "pasos.njk" %}

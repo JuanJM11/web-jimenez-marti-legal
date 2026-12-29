@@ -1,0 +1,20 @@
+---
+layout: documento.njk
+titulo: Privacidad
+traduccion: /en/privacy/
+permalink: /privacidad/
+descripcion: Qué datos personales se tratan cuando escribes a Jiménez Martí Legal y para qué.
+---
+<h2>Quién responde</h2>
+<div><p>{{ despacho.abogado }}, con los datos que figuran en el <a href="/aviso-legal/">aviso legal</a>. Para cualquier cuestión sobre tus datos, escríbeme al correo que figura en él.</p></div>
+<h2>Qué datos y para qué</h2>
+<div>
+<p>Esta web no tiene formularios, no usa cookies y no mide las visitas.</p>
+<p>Si me escribes o me llamas, trato los datos que me des para contestarte, comprobar si existe un conflicto de intereses y, si lo pides, prepararte un presupuesto. La base es la aplicación de medidas previas a un contrato, a petición tuya (artículo 6.1.b del Reglamento General de Protección de Datos). Los datos de la otra parte los trato por interés legítimo, para comprobar que puedo aceptar el asunto (artículo 6.1.f). No estás obligado a facilitarme datos, aunque sin ellos no podré contestarte. Si me encargas el asunto, el tratamiento se explica en la hoja de encargo.</p>
+</div>
+<h2>Cuánto tiempo</h2>
+<div><p>{% confirmar %}Si no llega a haber encargo, borro los mensajes al cabo de un año.{% endconfirmar %} Si lo hay, conservo el expediente mientras puedan exigirse responsabilidades y durante los plazos que fijen las leyes.</p></div>
+<h2>Quién más los ve</h2>
+<div><p>No cedo tus datos salvo obligación legal. Actúan como encargados del tratamiento la empresa que aloja la web, {% if despacho.alojamiento %}{{ despacho.alojamiento }}{% else %}{% falta "por determinar" %}{% endif %}, y la que presta el correo, {% if despacho.proveedorCorreo %}{{ despacho.proveedorCorreo }}{% else %}{% falta "por determinar" %}{% endif %}. La primera puede registrar la dirección IP de quien visita la página por motivos de seguridad (interés legítimo, artículo 6.1.f). {% if despacho.transferencias == "ninguna" %}Ninguna de las dos trata los datos fuera del Espacio Económico Europeo.{% elif despacho.transferencias %}{{ despacho.transferencias }}{% else %}{% falta "Indicar si alguna trata datos fuera del Espacio Económico Europeo y con qué garantías." %}{% endif %}</p></div>
+<h2>Tus derechos</h2>
+<div><p>Puedes pedir el acceso a tus datos, su rectificación, su supresión, su portabilidad o la limitación del tratamiento, y también oponerse a él, escribiéndome a ese mismo correo. Si crees que no se te ha atendido bien, puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p></div>

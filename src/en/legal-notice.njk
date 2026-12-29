@@ -1,0 +1,29 @@
+---
+layout: documento.njk
+titulo: Legal notice
+traduccion: /aviso-legal/
+permalink: /en/legal-notice/
+descripcion: Details of the owner of this website and terms of use.
+---
+<h2>Owner</h2>
+<div>
+<p>As required by article 10 of Spanish Law 34/2002, these are the details of the owner of this website:</p>
+<table>
+<tr><th scope="row">Name</th><td>{{ despacho.abogado }}, practising as {{ despacho.marca }}</td></tr>
+<tr><th scope="row">Tax ID (NIF)</th><td>{% if despacho.nif %}{{ despacho.nif }}{% else %}{% falta "Obligatorio" %}{% endif %}</td></tr>
+<tr><th scope="row">Address</th><td>{% if despacho.direccion %}{{ despacho.direccion }} {{ despacho.ciudad }}, Spain{% else %}{% falta "Domicilio. Obligatorio" %}{% endif %}</td></tr>
+<tr><th scope="row">Email</th><td>{{ despacho.correo }}</td></tr>
+<tr><th scope="row">Telephone</th><td>{% if despacho.telefono %}{{ despacho.telefono }}{% else %}{% falta "Teléfono. Obligatorio" %}{% endif %}</td></tr>
+<tr><th scope="row">Profession</th><td>Lawyer (<i lang="es">abogado</i>). {{ textos.en.colegiado }}</td></tr>
+<tr><th scope="row">Qualification</th><td>{{ despacho.tituloEn | safe }}, both awarded in Spain</td></tr>
+</table>
+<p>The profession is governed by the General Statute of the Spanish Legal Profession (Royal Decree 135/2021 of 2 March) and by the Code of Conduct of the Spanish Legal Profession, both available at <a href="https://www.abogacia.es">abogacia.es</a>.</p>
+</div>
+<h2>Website content</h2>
+<div>
+<p>The articles and information on these pages are general in nature and reflect the law and case law at the date they were written. They are not advice on a specific case and do not create a lawyer-client relationship.</p>
+<p>The texts were written by {{ despacho.abogado }}. They may be quoted with attribution and a link to the original.</p>
+<p>The English pages are a translation. If they differ from the <a href="/">Spanish version</a>, the Spanish version prevails.</p>
+</div>
+<h2>Last updated</h2>
+<div><p>{{ despacho.actualizadoEn }}</p></div>

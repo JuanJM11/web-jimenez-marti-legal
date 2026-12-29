@@ -1,0 +1,11 @@
+{
+  "name": "jimenez-marti-legal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ver": "BORRADOR=1 eleventy --serve",
+    "borrador": "BORRADOR=1 eleventy",
+    "publicar": "eleventy"
+  },
+  "dependencies": { "@11ty/eleventy": "3.2.0" }
+}

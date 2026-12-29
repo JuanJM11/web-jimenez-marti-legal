@@ -1,0 +1,123 @@
+{
+  "es": {
+    "inicio": {
+      "titulo": "<span>Abogado de pymes y</span> <span>particulares en Valencia</span>",
+      "sub": "Litigación civil y mercantil, contratación y derecho concursal."
+    },
+    "fotos": [
+      "ciencias",
+      "virgen",
+      "torre"
+    ],
+    "entrada": "Asesoramiento y defensa en asuntos civiles y mercantiles, desde la negociación del contrato hasta los tribunales.",
+    "bio": [
+      "Mi trayectoria se ha centrado principalmente en la litigación civil y mercantil: disputas contractuales y societarias, reclamaciones por deficiencias constructivas y procedimientos sobre compraventas y arrendamientos de inmuebles.",
+      "También he asesorado a empresas y particulares en la negociación de sus contratos, y a deudores en situación de insolvencia, tanto en el concurso de acreedores como en la segunda oportunidad.",
+      "Puedo intervenir en casi todas las fases de una operación civil o mercantil: reviso la propuesta inicial, redacto y negocio el contrato y, si surge un conflicto, asumo la defensa en el procedimiento."
+    ],
+    "servicios": "Servicios",
+    "pasosTitulo": "Cómo trabajo",
+    "pasos": [
+      [
+        "Escucho tu caso",
+        "Me expones tu situación, ya se trate de un pleito o de un contrato pendiente de firma. Una vez comprobado que no existe conflicto de intereses, reviso la documentación del asunto, incluida la que pueda resultar desfavorable. En la consulta examinamos las cuestiones principales, las opciones disponibles y las pruebas con las que cuentas."
+      ],
+      [
+        "Definimos la estrategia",
+        "Analizo en profundidad las cuestiones jurídicas y te expongo qué puede conseguirse con cada opción y qué riesgos conlleva. La estrategia se decide de común acuerdo, en función de tus intereses."
+      ],
+      [
+        "La llevamos a cabo",
+        "Me ocupo de las actuaciones acordadas, desde la primera hasta la última. En la mayoría de los pleitos civiles y mercantiles es obligatorio intentar un acuerdo antes de demandar, y también llevo esa negociación."
+      ],
+      [
+        "Te mantengo informado",
+        "Te informo de cada novedad, de los plazos y de las decisiones pendientes, y nos reunimos siempre que sea necesario. Si surge otra cuestión jurídica, aunque sea ajena al asunto, también puedo atenderla."
+      ]
+    ],
+    "cargo": "Abogado",
+    "formacion": "Formación",
+    "colegiacion": "Colegiación",
+    "idiomas": "Idiomas",
+    "articulos": "Artículos",
+    "contacto": {
+      "titulo": "Contacto",
+      "datos": "Datos de contacto",
+      "telefono": "Teléfono",
+      "direccion": "Despacho",
+      "texto": [
+        [
+          "Primer correo",
+          "Basta con exponer brevemente los hechos, identificar a la otra parte e indicar si hay algún plazo en curso. Con esos datos compruebo que no existe conflicto de intereses. Hasta que te lo confirme, no envíes documentación confidencial."
+        ],
+        [
+          "Si has recibido una demanda",
+          "Indica la fecha en que se te notificó. El plazo para contestar es de veinte días hábiles en el juicio ordinario y de diez en el verbal."
+        ]
+      ]
+    },
+    "intro": "Asesoro a empresas, autónomos y particulares en la redacción, negociación y revisión de sus contratos. Si surge un conflicto, me ocupo de la reclamación extrajudicial y de la defensa ante los tribunales.",
+    "numero": "N.º 19.841, Ilustre Colegio de Abogados de Valencia (ICAV)",
+    "firma": "La firma"
+  },
+  "en": {
+    "inicio": {
+      "titulo": "<span>Lawyer in Valencia, Spain,</span> <span>for businesses and individuals</span>",
+      "sub": "Civil and commercial litigation, contracts and insolvency."
+    },
+    "fotos": [
+      "ciencias",
+      "virgen",
+      "torre"
+    ],
+    "entrada": "Advice and representation in civil and commercial matters, from the negotiation of the contract to court proceedings.",
+    "bio": [
+      "I am a lawyer qualified in Spain (<i lang=\"es\">abogado</i>). My practice has focused mainly on civil and commercial litigation: contract and shareholder disputes, construction defect claims, and proceedings concerning property sales and leases.",
+      "I have also advised businesses and individuals on the negotiation of their contracts, and debtors facing insolvency, both in insolvency proceedings and under Spain’s debt relief scheme for individuals.",
+      "I can act at almost every stage of a civil or commercial transaction: I review the initial proposal, draft and negotiate the contract and, if a dispute arises, represent you in the proceedings."
+    ],
+    "servicios": "Services",
+    "pasosTitulo": "How I work",
+    "pasos": [
+      [
+        "I listen to your case",
+        "You explain your situation, whether it is a court case or a contract you are about to sign. Once I have confirmed that there is no conflict of interest, I review the documents, including any that may be unfavourable. In the consultation we examine the main issues, the options available and the evidence you have."
+      ],
+      [
+        "We define the strategy",
+        "I analyse the legal issues in depth and explain what each option could achieve and the risks it carries. We decide on the strategy together, according to your interests."
+      ],
+      [
+        "We carry it out",
+        "I carry out the steps we have agreed, from the first to the last. In most civil and commercial cases in Spain, the parties must attempt to reach an agreement before going to court, and I also conduct that negotiation."
+      ],
+      [
+        "I keep you informed",
+        "I report to you on every development, on deadlines and on pending decisions, and we meet whenever necessary. If another legal question arises, even an unrelated one, I can also assist with it."
+      ]
+    ],
+    "cargo": "Lawyer",
+    "formacion": "Education",
+    "colegiacion": "Bar membership",
+    "idiomas": "Languages",
+    "contacto": {
+      "titulo": "Contact",
+      "datos": "Contact details",
+      "telefono": "Telephone",
+      "direccion": "Office",
+      "texto": [
+        [
+          "Your first email",
+          "A brief account of the facts, the name of the other party and any deadline already running are enough. I use this information to check that there is no conflict of interest. Please do not send confidential documents until I have confirmed this."
+        ],
+        [
+          "If you have been served with a claim",
+          "Please state the date of service. The time limit for filing a defence is twenty working days in ordinary proceedings and ten in simplified proceedings (<i lang=\"es\">juicio verbal</i>)."
+        ]
+      ]
+    },
+    "intro": "I advise companies, sole traders and individuals on drafting, negotiating and reviewing their contracts. If a dispute arises, I handle the claim out of court and represent them before the Spanish courts.",
+    "numero": "No. 19841, Valencia Bar Association (ICAV)",
+    "firma": "The firm"
+  }
+}

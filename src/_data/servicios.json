@@ -1,0 +1,146 @@
+{
+  "es": [
+    {
+      "id": "contratos",
+      "foto": "sombra",
+      "titulo": "Contratación civil y mercantil",
+      "texto": [
+        "Redacto, negocio y reviso contratos de servicios, suministro, distribución, obra y préstamo. Si tu empresa firma habitualmente el modelo de la otra parte, puedo redactar uno propio para ella.",
+        "También reviso contratos de particulares antes de la firma."
+      ],
+      "resumen": "Redacción, negociación y revisión de contratos para empresas y particulares."
+    },
+    {
+      "id": "disputas",
+      "foto": "puerta",
+      "titulo": "Disputas contractuales",
+      "texto": [
+        "Represento a empresas y particulares en reclamaciones por impago o incumplimiento, tanto si las presentan como si las reciben. Las deudas documentadas pueden reclamarse mediante un procedimiento monitorio.",
+        "Si el contrato sigue en vigor, antes de enviar un requerimiento hay que decidir si interesa exigir su cumplimiento o resolverlo y reclamar los daños."
+      ],
+      "resumen": "Reclamaciones por impago o incumplimiento, para demandantes y demandados."
+    },
+    {
+      "id": "societario",
+      "foto": "ayuntamiento",
+      "titulo": "Derecho societario",
+      "texto": [
+        "Constituyo sociedades y redacto estatutos y pactos de socios.",
+        "En los conflictos societarios represento a socios o a la sociedad en la impugnación de acuerdos de la junta, la separación de socios y la responsabilidad de administradores."
+      ],
+      "resumen": "Constitución de sociedades, pactos de socios y conflictos societarios."
+    },
+    {
+      "id": "arrendamientos",
+      "foto": "balcones",
+      "titulo": "Arrendamientos y desahucios",
+      "texto": [
+        "Preparo contratos de arrendamiento de vivienda, local y nave, reclamo rentas impagadas y tramito desahucios, incluidos los de ocupantes sin título.",
+        "En la mayoría de los desahucios es necesario intentar antes un acuerdo y poder acreditarlo. Si el requerimiento se limita a exigir el pago, el tribunal puede inadmitir la demanda."
+      ],
+      "resumen": "Contratos, reclamación de rentas y desahucios."
+    },
+    {
+      "id": "compraventas",
+      "foto": "tejados",
+      "titulo": "Compraventas de inmuebles",
+      "texto": [
+        "Llevo procedimientos sobre arras, compraventas que no llegan a formalizarse ante notario, cargas no comunicadas y vicios ocultos. Estos últimos deben reclamarse en los seis meses siguientes a la entrega.",
+        "También reviso el contrato de arras antes de la firma."
+      ],
+      "resumen": "Arras, incumplimientos, cargas no comunicadas y vicios ocultos."
+    },
+    {
+      "id": "construccion",
+      "foto": "arcos",
+      "titulo": "Deficiencias constructivas",
+      "texto": [
+        "Represento a compradores, comunidades de propietarios y empresas frente a la promotora, la constructora o los técnicos de la obra, por humedades, grietas o instalaciones defectuosas.",
+        "La ley establece garantías de uno, tres o diez años desde la recepción de la obra, según el defecto, y un plazo de dos años para reclamar desde que aparece el daño. Conviene encargar cuanto antes el informe pericial. Si la obra quedó inacabada, la reclamación se basa en el contrato."
+      ],
+      "resumen": "Reclamaciones frente a promotoras, constructoras y técnicos."
+    },
+    {
+      "id": "concursal",
+      "foto": "torres",
+      "titulo": "Concurso y segunda oportunidad",
+      "texto": [
+        "Tramito la segunda oportunidad de particulares y autónomos que no pueden atender sus deudas. Asesoro a pymes desde los primeros retrasos en los pagos y, si procede, preparo la solicitud de concurso. El administrador debe presentarla en los dos meses siguientes a la fecha en que conoció o debió conocer la insolvencia.",
+        "También represento a acreedores en el concurso de su deudor."
+      ],
+      "resumen": "Segunda oportunidad, concurso de pymes y representación de acreedores."
+    }
+  ],
+  "en": [
+    {
+      "id": "contracts",
+      "foto": "sombra",
+      "titulo": "Civil and commercial contracts",
+      "texto": [
+        "I draft, negotiate and review contracts for services, supply, distribution, building work and loans. If your company usually signs the other party’s template, I can draft one of its own.",
+        "I also review contracts for individuals before they sign."
+      ],
+      "resumen": "Drafting, negotiation and review of contracts for businesses and individuals."
+    },
+    {
+      "id": "disputes",
+      "foto": "puerta",
+      "titulo": "Contract disputes",
+      "texto": [
+        "I represent businesses and individuals in claims for non-payment or breach of contract, whether they are bringing the claim or defending it. Documented debts can be claimed through the Spanish order for payment procedure (<i lang=\"es\">monitorio</i>).",
+        "If the contract is still in force, it is necessary to decide before sending formal notice whether to require performance or to terminate and claim damages."
+      ],
+      "resumen": "Claims for non-payment or breach, for claimants and defendants."
+    },
+    {
+      "id": "company-law",
+      "foto": "ayuntamiento",
+      "titulo": "Company law",
+      "texto": [
+        "I set up companies and draft articles of association and shareholders’ agreements.",
+        "In corporate disputes, I represent shareholders or the company in challenges to resolutions of the general meeting, shareholders’ exit rights and directors’ liability."
+      ],
+      "resumen": "Company formation, shareholders’ agreements and corporate disputes."
+    },
+    {
+      "id": "leases",
+      "foto": "balcones",
+      "titulo": "Leases and evictions",
+      "texto": [
+        "I prepare leases for homes, business premises and industrial units, claim unpaid rent and conduct eviction proceedings, including those against occupiers with no legal title.",
+        "In most evictions, the claimant must first attempt to reach an agreement and be able to prove it. If the letter only demands payment, the court may refuse to admit the claim."
+      ],
+      "resumen": "Lease contracts, rent claims and evictions."
+    },
+    {
+      "id": "property-sales",
+      "foto": "tejados",
+      "titulo": "Property sales",
+      "texto": [
+        "I conduct proceedings concerning deposits (<i lang=\"es\">arras</i>), sales that are never completed before a notary, undisclosed charges on the property and hidden defects. The latter must be claimed within six months of delivery.",
+        "I also review deposit contracts before they are signed."
+      ],
+      "resumen": "Deposits, breach, undisclosed charges and hidden defects."
+    },
+    {
+      "id": "construction",
+      "foto": "arcos",
+      "titulo": "Construction defects",
+      "texto": [
+        "I represent buyers, owners’ associations and companies against the developer, the builder or the architects and other professionals involved, over damp, cracks or faulty installations.",
+        "Spanish law provides for liability periods of one, three or ten years from acceptance of the building work, depending on the defect, and a two-year time limit to claim from the date the damage appears. It is advisable to commission the expert report as soon as possible. If the work was left unfinished, the claim is based on the contract."
+      ],
+      "resumen": "Claims against developers, builders and building professionals."
+    },
+    {
+      "id": "insolvency",
+      "foto": "torres",
+      "titulo": "Insolvency and debt relief",
+      "texto": [
+        "I handle applications under the debt relief scheme (<i lang=\"es\">segunda oportunidad</i>) for individuals and sole traders who cannot meet their debts. I advise small and medium-sized companies from the first late payments and, where appropriate, prepare the insolvency filing. Directors must file within two months of the date on which they knew, or should have known, of the insolvency.",
+        "I also represent creditors in their debtor’s insolvency proceedings."
+      ],
+      "resumen": "Debt relief, insolvency of smaller companies and creditors’ claims."
+    }
+  ]
+}

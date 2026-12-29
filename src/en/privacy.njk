@@ -1,0 +1,20 @@
+---
+layout: documento.njk
+titulo: Privacy
+traduccion: /privacidad/
+permalink: /en/privacy/
+descripcion: What personal data is processed when you write to Jiménez Martí Legal, and why.
+---
+<h2>Who is responsible</h2>
+<div><p>{{ despacho.abogado }}, whose details are in the <a href="/en/legal-notice/">legal notice</a>. For any question about your data, use the email address given there.</p></div>
+<h2>What data, and why</h2>
+<div>
+<p>This website has no forms, uses no cookies and does not track visits.</p>
+<p>If you write to me or call me, I use the data you give me to reply, to check for conflicts of interest and, if you ask for one, to prepare a quote. The legal basis is taking steps at your request before entering into a contract (article 6(1)(b) of the General Data Protection Regulation). I process the other party’s data on the basis of legitimate interests, to check that I can take the case (article 6(1)(f)). You are not obliged to give me any data, although without it I cannot reply. If you instruct me, the engagement letter explains how your data is processed.</p>
+</div>
+<h2>How long</h2>
+<div><p>{% confirmar %}If you do not instruct me, I delete the messages after one year.{% endconfirmar %} If you do, I keep the file for as long as liability may arise and for the periods set by law.</p></div>
+<h2>Who else sees it</h2>
+<div><p>I do not share your data unless the law requires it. Two companies act as data processors: the website host, {% if despacho.alojamiento %}{{ despacho.alojamiento }}{% else %}{% falta "por determinar" %}{% endif %}, and the email provider, {% if despacho.proveedorCorreo %}{{ despacho.proveedorCorreo }}{% else %}{% falta "por determinar" %}{% endif %}. The host may log visitors’ IP addresses for security reasons (legitimate interests, article 6(1)(f)). {% if despacho.transferencias == "ninguna" %}Neither of them processes the data outside the European Economic Area.{% elif despacho.transferenciasEn %}{{ despacho.transferenciasEn }}{% else %}{% falta "Indicar si alguna trata datos fuera del Espacio Económico Europeo y con qué garantías." %}{% endif %}</p></div>
+<h2>Your rights</h2>
+<div><p>You can ask for access to your data, its rectification, erasure or portability, or the restriction of its processing, and you can also object to it, by writing to that same address. If you feel your request has not been handled properly, you can complain to the <a href="https://www.aepd.es">Spanish Data Protection Agency</a>.</p></div>

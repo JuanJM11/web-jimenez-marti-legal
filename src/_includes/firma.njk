@@ -1,0 +1,25 @@
+---
+layout: base.njk
+clase: interior
+---
+{% from "foto.njk" import foto %}{% set T = paginas[idioma] %}{% set es = idioma == "es" %}
+<div class="cabeza">{{ foto("horizonte", "", "100vw", true, true) }}<h1>{{ T.firma }}</h1></div>
+<section class="ficha">
+  <div class="retrato">{% if despacho.foto %}<img src="{{ despacho.foto }}" alt="{{ despacho.abogado }}" width="800" height="1000">{% elif borrador %}<div class="hueco" lang="es"><mark>Tu fotografía. Si no la pones, aquí queda solo tu nombre.</mark></div>{% endif %}
+    <h2>{{ despacho.abogado }}</h2>
+    <p>{{ T.cargo }}</p>
+  </div>
+  <div>
+    <p class="entrada">{{ T.entrada }}</p>
+    {% for p in T.bio %}<p>{{ p | safe }}</p>
+    {% endfor %}
+    <dl>
+      <dt>{{ T.formacion }}</dt>
+      <dd>{% for f in (despacho.formacion if es else despacho.formacionEn) %}<p>{{ f | safe }}</p>{% endfor %}</dd>
+      <dt>{{ T.colegiacion }}</dt>
+      <dd>{{ T.numero }}</dd>
+      <dt>{{ T.idiomas }}</dt>
+      <dd>{{ despacho.idiomas if es else despacho.idiomasEn }}</dd>
+    </dl>
+  </div>
+</section>

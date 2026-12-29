@@ -1,0 +1,68 @@
+{
+  "es": {
+    "locale": "es_ES",
+    "inicio": "/",
+    "saltar": "Ir al contenido",
+    "secciones": "Secciones",
+    "nav": [
+      [
+        "/la-firma/",
+        "La firma"
+      ],
+      [
+        "/servicios/",
+        "Servicios"
+      ]
+    ],
+    "contacto": [
+      "/contacto/",
+      "Contacto"
+    ],
+    "abogadoEn": "Abogado en",
+    "colegiado": "Colegiado 19.841 del Ilustre Colegio de Abogados de Valencia (ICAV)",
+    "legal": [
+      "/aviso-legal/",
+      "Aviso legal"
+    ],
+    "privacidad": [
+      "/privacidad/",
+      "Privacidad"
+    ],
+    "otroIdioma": "en",
+    "otroNombre": "English",
+    "otroInicio": "/en/"
+  },
+  "en": {
+    "locale": "en_GB",
+    "inicio": "/en/",
+    "saltar": "Skip to content",
+    "secciones": "Sections",
+    "nav": [
+      [
+        "/en/the-firm/",
+        "The firm"
+      ],
+      [
+        "/en/services/",
+        "Services"
+      ]
+    ],
+    "contacto": [
+      "/en/contact/",
+      "Contact"
+    ],
+    "abogadoEn": "Lawyer in",
+    "colegiado": "Member no. 19841 of the Valencia Bar Association (ICAV)",
+    "legal": [
+      "/en/legal-notice/",
+      "Legal notice"
+    ],
+    "privacidad": [
+      "/en/privacy/",
+      "Privacy"
+    ],
+    "otroIdioma": "es",
+    "otroNombre": "Español",
+    "otroInicio": "/"
+  }
+}
